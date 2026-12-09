@@ -1,0 +1,27 @@
+BF_RT = "Como na hibrida; sem nova decisao PR depois de BF; retorno final planejado"
+arquitetura = "x86_64"
+ciclos_avaliados = 5184
+configuracoes = 36
+configuracoes_por_instancia = 12
+controles_manuais = 25
+dados_sha256 = "5365ee3ba191220aacf4a574e058d2af303fc3be76a427b6466fd14c0383d5e3"
+desempate = "Custo total e depois ordem lexicografica da rota orientada; empate de sentidos preserva o direto canonico"
+distancia = "Comparacao estrita (10) em todos os estados preventivos admissiveis"
+escopo = "Rotas otimizadas separadamente para cada politica; enumeracao exata, um veiculo"
+execucoes_cenarios = 605952
+finalizada_em_utc = "2026-11-19T21:24:34Z"
+iniciada_em_utc = "2026-11-19T21:23:21Z"
+instancias = 3
+julia = "1.12.6"
+limiares_risco = ["11/20", "13/20", "3/4", "17/20", "19/20"]
+orientacoes_avaliadas = 10368
+origem = "Dados sinteticos fixos do projeto; nao sao dados dos autores"
+pares_hibrida = ["9/20,11/20", "7/20,13/20", "1/4,3/4", "3/20,17/20", "1/20,19/20"]
+risco = "PR se p >= theta_risco; theta_risco igual ao limite superior da hibrida"
+semente = "Nao se aplica: dados fixos, enumeracao deterministica, sem amostragem"
+sistema = "NT"
+solver = "nenhum"
+status = "concluida"
+tempo = "Inclui validacao exaustiva e eventual compilacao; nao e benchmark comparavel ao artigo ou a solver sem essa validacao"
+
+dados = "data/casos_AB.toml"

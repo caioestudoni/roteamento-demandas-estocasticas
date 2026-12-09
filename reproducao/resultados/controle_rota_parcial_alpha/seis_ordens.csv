@@ -1,0 +1,7 @@
+ordem,rota_direta,rota_inversa,planejado,recurso_direto_exato,recurso_inverso_exato,minimo_do_ciclo_exato,condicional_na_entrada_q6_exato,ultimo_com_q6_exato
+B-C-D,DEP-A-B-C-D-E-DEP,DEP-E-D-C-B-A-DEP,30,174/25,114/25,114/25,6/1,36/5
+B-D-C,DEP-A-B-D-C-E-DEP,DEP-E-C-D-B-A-DEP,29,179/25,124/25,124/25,7/1,36/5
+C-B-D,DEP-A-C-B-D-E-DEP,DEP-E-D-B-C-A-DEP,30,174/25,114/25,114/25,6/1,36/5
+C-D-B,DEP-A-C-D-B-E-DEP,DEP-E-B-D-C-A-DEP,28,184/25,134/25,134/25,8/1,36/5
+D-B-C,DEP-A-D-B-C-E-DEP,DEP-E-C-B-D-A-DEP,29,179/25,124/25,124/25,7/1,36/5
+D-C-B,DEP-A-D-C-B-E-DEP,DEP-E-B-C-D-A-DEP,28,184/25,134/25,134/25,8/1,36/5

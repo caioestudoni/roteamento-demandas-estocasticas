@@ -1,0 +1,26 @@
+caso,custo_exato,BF_exato,RT_exato,PR_exato,coincidencia_exata
+Sem recurso,0/1,0/1,0/1,0/1,true
+BF controlado,5/1,1/2,0/1,0/1,true
+PR por risco alto,2/1,0/1,0/1,1/1,true
+RT antes do fim,3/1,0/1,1/2,0/1,true
+Zero no ultimo cliente,0/1,0/1,0/1,0/1,true
+Intermediario: PR,2/1,0/1,0/1,1/1,true
+Intermediario: prosseguir,5/1,1/2,0/1,0/1,true
+Intermediario: empate,5/1,1/2,0/1,0/1,true
+Sem PR adicional apos BF,31/5,3/100,0/1,49/50,true
+Classica: BF sem PR,5/1,1/2,0/1,0/1,true
+Risco 55: prosseguir,5/1,1/2,0/1,0/1,true
+Risco: igualdade em 50,2/1,0/1,0/1,1/1,true
+Distancia: PR de desvio 2,2/1,0/1,0/1,1/1,true
+Risco: igualdade em 55,2/1,0/1,0/1,1/1,true
+Risco 65: BF de probabilidade 55,11/2,11/20,0/1,0/1,true
+Distancia: empate prossegue,5/1,1/2,0/1,0/1,true
+Classica: RT antes do fim,3/1,0/1,1/2,0/1,true
+Risco: RT antes do fim,3/1,0/1,1/2,0/1,true
+Distancia: PR antecipa RT,1/1,0/1,0/1,1/2,true
+Distancia: media e soma de todos os restantes,2/1,0/1,0/1,1/1,true
+Classica: falha futura em C,33/10,3/20,0/1,0/1,true
+Risco: falha futura em C,33/10,3/20,0/1,0/1,true
+Classica: zero no ultimo,0/1,0/1,0/1,0/1,true
+Risco: zero no ultimo,0/1,0/1,0/1,0/1,true
+Distancia: zero no ultimo,0/1,0/1,0/1,0/1,true

@@ -1,0 +1,79 @@
+# Instancias pequenas construidas pelo projeto, nao dados dos autores.
+# Coordenadas inteiras; distancias euclidianas arredondadas ao inteiro mais proximo.
+# b = media das distancias dos clientes ao deposito (regra do artigo).
+# Distribuicoes escolhidas para testes pequenos; nao reproduzem o gerador original.
+
+[[instancias]]
+nome = "quatro_clientes"
+Q = 14
+coordenadas = [[0,0],[2,8],[8,2],[10,9],[4,14]]
+[[instancias.demandas]]
+vertice = 2
+valores = [1,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 3
+valores = [2,4]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 4
+valores = [1,3,5]
+probabilidades = ["1/4","1/2","1/4"]
+[[instancias.demandas]]
+vertice = 5
+valores = [2,6]
+probabilidades = ["1/2","1/2"]
+
+[[instancias]]
+nome = "cinco_clientes"
+Q = 17
+coordenadas = [[0,0],[3,12],[13,2],[15,13],[4,17],[18,6]]
+[[instancias.demandas]]
+vertice = 2
+valores = [1,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 3
+valores = [2,4]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 4
+valores = [1,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 5
+valores = [2,4]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 6
+valores = [1,5]
+probabilidades = ["1/2","1/2"]
+
+[[instancias]]
+nome = "seis_clientes"
+Q = 23
+coordenadas = [[0,0],[2,9],[12,2],[15,11],[5,17],[19,5],[18,18]]
+[[instancias.demandas]]
+vertice = 2
+valores = [2,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 3
+valores = [2,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 4
+valores = [2,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 5
+valores = [2,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 6
+valores = [2,5]
+probabilidades = ["1/2","1/2"]
+[[instancias.demandas]]
+vertice = 7
+valores = [2,5]
+probabilidades = ["1/2","1/2"]

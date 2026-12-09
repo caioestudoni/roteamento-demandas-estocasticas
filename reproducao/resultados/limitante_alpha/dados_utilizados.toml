@@ -1,0 +1,414 @@
+[[instancias]]
+Q = 31
+coordenadas = [[12, 12], [16, 14], [11, 6], [1, 23], [23, 19], [22, 7], [4, 13], [22, 22], [16, 11]]
+nome = "n8_semente_811"
+semente = 811
+
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 3]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 3]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 6]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [2, 4]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 6]
+    vertice = 9
+[[instancias]]
+Q = 38
+coordenadas = [[12, 12], [16, 14], [11, 6], [1, 23], [23, 19], [22, 7], [4, 13], [22, 22], [16, 11], [21, 8], [10, 21]]
+nome = "n10_semente_811"
+semente = 811
+
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 3]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 3]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 6]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [2, 4]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 6]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 4]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 4]
+    vertice = 11
+[[instancias]]
+Q = 48
+coordenadas = [[12, 12], [16, 14], [11, 6], [1, 23], [23, 19], [22, 7], [4, 13], [22, 22], [16, 11], [21, 8], [10, 21], [18, 18], [18, 6]]
+nome = "n12_semente_811"
+semente = 811
+
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 3]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [1, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 3]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 6]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [2, 4]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 6]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 4]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 4]
+    vertice = 11
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 7]
+    vertice = 12
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [2, 4]
+    vertice = 13
+[[instancias]]
+Q = 29
+coordenadas = [[12, 12], [1, 9], [22, 24], [2, 7], [1, 11], [20, 6], [13, 6], [23, 10], [17, 10]]
+nome = "n8_semente_823"
+semente = 823
+
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 3]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [2, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 4]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 5]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 9
+[[instancias]]
+Q = 34
+coordenadas = [[12, 12], [1, 9], [22, 24], [2, 7], [1, 11], [20, 6], [13, 6], [23, 10], [17, 10], [15, 9], [13, 12]]
+nome = "n10_semente_823"
+semente = 823
+
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 3]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [2, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 4]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 5]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 4]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 3]
+    vertice = 11
+[[instancias]]
+Q = 42
+coordenadas = [[12, 12], [1, 9], [22, 24], [2, 7], [1, 11], [20, 6], [13, 6], [23, 10], [17, 10], [15, 9], [13, 12], [21, 20], [21, 19]]
+nome = "n12_semente_823"
+semente = 823
+
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 3]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [2, 5]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [2, 4]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["3/4", "1/4"]
+    valores = [1, 5]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 7]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 4]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 3]
+    vertice = 11
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 5]
+    vertice = 12
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [2, 4]
+    vertice = 13
+[[instancias]]
+Q = 38
+coordenadas = [[12, 12], [19, 11], [15, 24], [22, 15], [23, 1], [18, 4], [9, 7], [6, 21], [20, 13]]
+nome = "n8_semente_827"
+semente = 827
+
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 3]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 7]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 9
+[[instancias]]
+Q = 46
+coordenadas = [[12, 12], [19, 11], [15, 24], [22, 15], [23, 1], [18, 4], [9, 7], [6, 21], [20, 13], [18, 17], [18, 24]]
+nome = "n10_semente_827"
+semente = 827
+
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 3]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 7]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [3, 7]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 3]
+    vertice = 11
+[[instancias]]
+Q = 54
+coordenadas = [[12, 12], [19, 11], [15, 24], [22, 15], [23, 1], [18, 4], [9, 7], [6, 21], [20, 13], [18, 17], [18, 24], [13, 11], [11, 19]]
+nome = "n12_semente_827"
+semente = 827
+
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 5]
+    vertice = 2
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 4]
+    vertice = 3
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 4
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 5
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [1, 3]
+    vertice = 6
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [3, 7]
+    vertice = 7
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [2, 6]
+    vertice = 8
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [3, 7]
+    vertice = 9
+    [[instancias.demandas]]
+    probabilidades = ["2/3", "1/3"]
+    valores = [3, 7]
+    vertice = 10
+    [[instancias.demandas]]
+    probabilidades = ["1/4", "3/4"]
+    valores = [1, 3]
+    vertice = 11
+    [[instancias.demandas]]
+    probabilidades = ["1/2", "1/2"]
+    valores = [3, 5]
+    vertice = 12
+    [[instancias.demandas]]
+    probabilidades = ["1/3", "2/3"]
+    valores = [1, 5]
+    vertice = 13
